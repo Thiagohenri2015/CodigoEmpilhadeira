@@ -1,6 +1,6 @@
 # Smart Stock — Empilhadeira
 
-Firmware em C++ (ESP32) da empilhadeira do TCC **Smart Stock**, de Engenharia da Computação. O sistema web de estoque está no repositório [TCC](https://github.com/Thiagohenri2015/TCC).
+Firmware em C++ (ESP32) da empilhadeira do TCC **Smart Stock**, de Engenharia da Computação. O sistema web de estoque está no repositório [smart-stock-web](https://github.com/Thiagohenri2015/smart-stock-web).
 
 ## O que o firmware faz
 
